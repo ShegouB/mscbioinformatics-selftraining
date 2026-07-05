@@ -1,10 +1,10 @@
-# 🧬 Week 1 — Day 1 & 2 Summary
+# Week 1 — Day 1 & 2 Summary
 ## MSc Bioinformatics Self-Training Program · Igbega X
 **Boris Djagou · Cotonou, Bénin · July 1–2, 2026**
 
 ---
 
-## 📅 Day 1 — Wednesday July 1, 2026
+## Day 1 — Wednesday July 1, 2026
 
 ### Topic: Linux CLI + NCBI FTP + Genome Download
 
@@ -77,7 +77,7 @@ Sequences: 14 chromosomes (NC_004325.2 → NC_037283.1)
 
 ---
 
-## 📅 Day 2 — Thursday July 2, 2026
+## Day 2 — Thursday July 2, 2026
 
 ### Topic: Python — Data Types, Lists, Dicts, Loops + Real Genomic Analysis
 
@@ -198,12 +198,11 @@ NC_037283.1     3291936         18.44      81.56
 
 ---
 
-## 📁 Project Folder Structure (end of Day 2)
+## Project Folder Structure (end of Day 2)
 
 ```
 ~/bioinformatics/week1/
 ├── day2_exercise.py
-└── project1/
     ├── data/
     │   └── pfalciparum_3D7_genome.fna      ← 23 MB genome
     ├── scripts/
@@ -220,10 +219,10 @@ NC_037283.1     3291936         18.44      81.56
 |---|---|---|
 | Day 1 — Jul 1 | Linux CLI + NCBI FTP + genome download | ✅ Done |
 | Day 2 — Jul 2 | Python dicts/loops + GC content analysis | ✅ Done |
-| Day 3 — Jul 3 | Python functions + file I/O + FASTA parser from scratch | ⏳ Tomorrow |
-| Day 4 — Jul 4 | BioPython: SeqIO, Seq objects, reading GenBank | ⏳ |
-| Day 5 — Jul 5 | Genome databases: NCBI, UniProt, Entrez API | ⏳ |
-| **Saturday Jul 5** | **PROJECT #1 — Malaria Genome GC-Content Scanner** | 📦 |
+| Day 3 — Jul 3 | Python functions + file I/O + FASTA parser from scratch | ⏳ |
+| Day 4 — Jul 4 | Project #1 | ⏳ |
+| Day 5 — Jul 5 | Rosalind info problem solve | ⏳ |
+| **Saturday Jul 4** | **PROJECT #1 — Malaria Genome GC-Content Scanner** | 📦 |
 
 ---
 
